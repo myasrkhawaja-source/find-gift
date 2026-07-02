@@ -1,0 +1,32 @@
+.home{
+    text-align:center;
+    padding:60px;
+}
+
+.home h1{
+    font-size:45px;
+    color:#7c3aed;
+}
+
+.home p{
+    
+    color:#b6a8a8;
+    font: size 15px bold;
+    line-height: 1.6;
+}
+
+@media (max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+.results-container{
+    grid-template-columns:1fr;
+}
+
+.gift-form{
+    width:90%;
+}
+
+}

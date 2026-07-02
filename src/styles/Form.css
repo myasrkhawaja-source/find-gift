@@ -1,0 +1,61 @@
+.gift-form {
+  max-width: 450px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.gift-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #7c3aed;
+}
+
+.gift-form label {
+  font-weight: bold;
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.gift-form select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.gift-form button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 17px;
+  transition: .3s;
+}
+
+.gift-form button:hover {
+  background: #5b21b6;
+}
+@media (max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+.results-container{
+    grid-template-columns:1fr;
+}
+
+.gift-form{
+    width:90%;
+}
+
+}

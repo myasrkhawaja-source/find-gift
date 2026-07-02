@@ -1,0 +1,21 @@
+.results-container {
+  display: grid;
+  gap: 10px;
+  padding: 10px;
+  justify-items: center;
+}
+@media (max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+.results-container{
+    grid-template-columns:1fr;
+}
+
+.gift-form{
+    width:90%;
+}
+
+}

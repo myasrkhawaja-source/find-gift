@@ -1,0 +1,140 @@
+[
+  {
+    "id": 1,
+    "title": "Chocolate Box",
+    "occasion": "Birthday",
+    "gender": "Female",
+    "age": "Adult",
+    "price": 25,
+    "image": "/images/chocolate.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Watch",
+    "occasion": "Birthday",
+    "gender": "Male",
+    "age": "Adult",
+    "price": 120,
+    "image": "/images/watch.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Flower Bouquet",
+    "occasion": "Anniversary",
+    "gender": "Female",
+    "age": "Adult",
+    "image": "/images/flowers.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Football",
+    "occasion": "Birthday",
+    "gender": "Male",
+    "age": "Teen",
+    "price": 30,
+    "image": "/images/football.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Toy Car",
+    "occasion": "Birthday",
+    "gender": "Male",
+    "age": "Child",
+    "price": 20,
+    "image": "/images/toycar.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Book",
+    "occasion": "Graduation",
+    "gender": "Female",
+    "age": "Adult",
+    "price": 18,
+    "image": "/images/book.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Laptop Bag",
+    "occasion": "Graduation",
+    "gender": "Male",
+    "age": "Adult",
+    "price": 55,
+    "image": "/images/laptopbag.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Mug",
+    "occasion": "Wedding",
+    "gender": "Female",
+    "age": "Adult",
+    "price": 15,
+    "image": "/images/mug.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Ring",
+    "occasion": "Wedding",
+    "gender": "Female",
+    "age": "Adult",
+    "price": 500,
+    
+    "image": "/images/ring.jpg"
+  },
+  {
+    "id": 10,
+    "title": "makeup girl",
+    "occasion": "Birthday",
+    "gender": "Female",
+    "age": "Child",
+    "price": 70,
+    "image": "/images/makeup.jpg"
+  },
+  {
+    "id": 11,
+    "title": "perfume girl",
+    "occasion": "Birthday",
+    "gender": "Female",
+    "age": "Child",
+    "price": 150,
+    "image": "/images/perfumegirl.jpg"
+  },
+  {
+    "id": 12,
+    "title": "snowball",
+    "occasion": "Birthday",
+    "gender": "Female",
+    "age": "Child",
+    "price": 50,
+    "image": "/images/snowball.jpg"
+  }
+  ,
+  {
+    "id": 13,
+    "title": "perfume boy",
+    "occasion": "Birthday",
+    "gender": "Male",
+    "age": "Teen",
+    "price": 60,
+    "image": "/images/perfumeboy.jpg"
+  },
+
+  {
+    "id": 14,
+    "title": "perfume women",
+    "occasion": "Birthday",
+    "gender": "Female",
+    "age": "Adult",
+    "price": 405,
+    "image": "/images/perfumewomen.jpg"
+  },
+
+  {
+    "id": 15,
+    "title": "perfume men",
+    "occasion": "Birthday",
+    "gender": "Male",
+    "age": "Senior",
+    "price": 410,
+    "image": "/images/perfumemen.jpg"
+  }
+]
